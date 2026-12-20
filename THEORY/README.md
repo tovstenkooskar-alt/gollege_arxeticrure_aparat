@@ -1,12 +1,11 @@
 # Материалы курса
 
-[Все задания](../README.md) · [Презентации преподавателя](https://github.com/yaroslavrychikin-crypto/architectura-apparatnix-sredstv/tree/main/Theory)
+[↑ Главная](../README.md) · [Презентации преподавателя](https://github.com/yaroslavrychikin-crypto/architectura-apparatnix-sredstv/tree/main/Theory)
 
 ## Конспекты
 
-- [Элементы процессора](../LESSONS/lesson-03/cpu-notes.md)
-- [Рабочий цикл процессора](../LESSONS/lesson-03/cycle.md)
-- [Управление памятью](../LESSONS/lesson-05/memory.md)
+- [Процессор и рабочий цикл](../HOMEWORKS/homework-03/report.md)
+- [Управление памятью](../HOMEWORKS/homework-05/report.md)
 
 ## Задания и симулятор
 
