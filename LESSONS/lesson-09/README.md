@@ -6,7 +6,7 @@
 
 ## 1. Виртуализация
 
-На Intel проверяю Security → Virtualization → Intel Virtualization Technology. У AMD похожая опция называется SVM. После сохранения и перезагрузки проверяю статус в Windows. Для моего компьютера виртуализация включена.
+На Intel проверяю Security → Virtualization → Intel Virtualization Technology. У AMD похожая опция называется SVM. После сохранения и перезагрузки проверяю статус в Windows. Для моего компьютера [результат проверки приведён в ДЗ 10](../lesson-10/README.md).
 
 ## 2. TPM и BitLocker
 
