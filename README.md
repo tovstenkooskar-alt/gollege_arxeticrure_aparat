@@ -30,8 +30,8 @@
 Из корневой папки репозитория в PowerShell с Python 3 можно выполнить
 
 ```powershell
-py LESSONS/lesson-01/lesson.py
-py LESSONS/lesson-12/lesson.py
+py LESSONS/lesson-01/truth_tables.py
+py LESSONS/lesson-12/logic_operations.py
 ```
 
 Первая программа печатает отдельную таблицу для каждого выражения. Последняя сводит результаты в одну таблицу и сравнивает логические и побитовые операции.
