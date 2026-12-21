@@ -10,8 +10,6 @@
 
 <img src="img/rtx3070.jpg" width="600" alt="MSI GeForce RTX 3070 Ventus 3X OC">
 
-*Фото [TheStriker](https://commons.wikimedia.org/wiki/File:MSI_GeForce_RTX_3070_VENTUS_3X_OC.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)*
-
 ## 2. CPU и GPU
 
 В игре CPU считает движение и столкновения объектов. GPU параллельно рассчитывает цвет множества пикселей.
@@ -47,7 +45,7 @@ NVIDIA GeForce RTX 3070, 8192 MiB, 591.44, 240.00 W
 
 8192 МиБ = 8 ГиБ. 240 Вт — верхний предел мощности, текущее потребление зависит от нагрузки.
 
-У RTX 3070 5888 ядер CUDA и память GDDR6. Для эталонной карты [NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3070/) указывает 220 Вт.
+У RTX 3070 5888 ядер CUDA и память GDDR6. Энергопотребление эталонной карты составляет 220 Вт.
 
 | Характеристика | Значение |
 |---|---|
