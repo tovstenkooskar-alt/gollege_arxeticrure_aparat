@@ -1,6 +1,6 @@
 # Материалы курса
 
-[↑ Главная](../README.md) · [Презентации преподавателя](https://github.com/yaroslavrychikin-crypto/architectura-apparatnix-sredstv/tree/main/Theory)
+[Презентации преподавателя](https://github.com/yaroslavrychikin-crypto/architectura-apparatnix-sredstv/tree/main/Theory)
 
 ## Конспекты
 

@@ -1,7 +1,5 @@
 # BIOS и UEFI в симуляторе Lenovo
 
-[К заданию](README.md)
-
 Опыт выполнен в [симуляторе Lenovo](https://download.lenovo.com/bsco/index.html) для ThinkPad T14s Gen 5 (21LS). Наблюдения относятся к этой модели симулятора.
 
 ## 1. Разделы меню
@@ -123,5 +121,3 @@ Secure Boot проверяет подпись загрузчика. Неподп
 ![Сохранение по F10](img/10-f10.png)
 
 6. Повторный вход в Startup → Boot показывает тот же порядок: USB HDD, затем NVMe0. Пароль супервизора остаётся Enabled, Secure Boot остаётся On. Пустым полем пароль не снимается. Повторный Load Factory Defaults снял пароль (статус Disabled) и вернул порядок загрузки: первым снова Windows Boot Manager, NVMe0 на четвёртом месте, USB HDD на пятом.
-
-[↑ К списку работ](../README.md)
