@@ -10,6 +10,8 @@
 
 <img src="img/rtx3070.jpg" width="600" alt="MSI GeForce RTX 3070 Ventus 3X OC">
 
+*Фото [TheStriker](https://commons.wikimedia.org/wiki/File:MSI_GeForce_RTX_3070_VENTUS_3X_OC.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)*
+
 ## 2. CPU и GPU
 
 В игре CPU считает движение и столкновения объектов. GPU параллельно рассчитывает цвет множества пикселей.
